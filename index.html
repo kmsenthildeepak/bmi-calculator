@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BMI Calculator | Health & Wellness</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <section class="bmi-card">
+
+            <!-- Header -->
+            <div class="header">
+                <div class="icon-circle">
+                    ⚕
+                </div>
+
+                <h1>BMI Calculator</h1>
+
+                <p>
+                    Calculate your Body Mass Index and understand
+                    your healthy weight range.
+                </p>
+            </div>
+
+
+            <!-- Calculator Form -->
+            <form id="bmiForm">
+
+                <div class="input-group">
+
+                    <label for="weight">
+                        Weight
+                        <span>kg</span>
+                    </label>
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">⚖</span>
+
+                        <input
+                            type="number"
+                            id="weight"
+                            placeholder="Enter your weight"
+                            min="1"
+                            step="0.1"
+                            required>
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="height">
+                        Height
+                        <span>m</span>
+                    </label>
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">↕</span>
+
+                        <input
+                            type="number"
+                            id="height"
+                            placeholder="Enter your height"
+                            min="0.1"
+                            step="0.01"
+                            required>
+                    </div>
+
+                    <small>Example: 1.75 m</small>
+
+                </div>
+
+
+                <div class="button-group">
+
+                    <button type="submit" class="calculate-btn">
+                        Calculate BMI
+                    </button>
+
+                    <button type="button" id="resetBtn" class="reset-btn">
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- Result -->
+            <section id="result" class="result-card">
+
+                <div class="result-header">
+                    <h2>Your BMI Result</h2>
+
+                    <span id="bmiBadge" class="badge">
+                        Waiting
+                    </span>
+                </div>
+
+
+                <div class="bmi-number">
+                    <span id="bmiValue">--</span>
+                    <small>BMI</small>
+                </div>
+
+
+                <div class="category">
+                    <span>Category</span>
+                    <strong id="bmiCategory">--</strong>
+                </div>
+
+
+                <!-- BMI Scale -->
+                <div class="bmi-scale">
+
+                    <div class="scale-bar">
+                        <div class="scale-segment underweight"></div>
+                        <div class="scale-segment normal"></div>
+                        <div class="scale-segment overweight"></div>
+                        <div class="scale-segment obese"></div>
+                    </div>
+
+                    <div class="scale-labels">
+                        <span>Underweight</span>
+                        <span>Normal</span>
+                        <span>Overweight</span>
+                        <span>Obese</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Health Suggestion -->
+            <section id="suggestion" class="suggestion-card">
+
+                <div class="suggestion-icon">
+                    💡
+                </div>
+
+                <div>
+                    <h2>Health Suggestion</h2>
+
+                    <p id="healthSuggestion">
+                        Enter your weight and height to receive
+                        a personalized BMI-based suggestion.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- Disclaimer -->
+            <p class="disclaimer">
+                BMI is a general screening tool and does not replace
+                professional medical advice.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="bmi.js"></script>
+
+</body>
+
+</html>

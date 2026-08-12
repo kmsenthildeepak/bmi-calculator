@@ -1,0 +1,458 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eef6ff, #f8fbff);
+    color: #172033;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   Main Page
+========================= */
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+/* =========================
+   Main Card
+========================= */
+
+.bmi-card {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(30, 70, 120, 0.12);
+}
+
+
+/* =========================
+   Header
+========================= */
+
+.header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.icon-circle {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 16px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #e8f2ff;
+    color: #2563eb;
+
+    font-size: 28px;
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #172033;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #6b7280;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   Input Fields
+========================= */
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.input-group label span {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #6b7280;
+    font-size: 18px;
+
+    pointer-events: none;
+}
+
+input {
+    width: 100%;
+    height: 52px;
+
+    padding: 0 16px 0 46px;
+
+    border: 1.5px solid #dbe3ef;
+    border-radius: 12px;
+
+    background: #f9fbfd;
+
+    font-size: 15px;
+    color: #172033;
+
+    outline: none;
+
+    transition: 0.2s ease;
+}
+
+input:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.10);
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+.input-group small {
+    display: block;
+    margin-top: 6px;
+
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+
+/* =========================
+   Buttons
+========================= */
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+button {
+    height: 52px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.calculate-btn {
+    flex: 1;
+
+    background: #2563eb;
+    color: white;
+
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.22);
+}
+
+.calculate-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.reset-btn {
+    width: 100px;
+
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.reset-btn:hover {
+    background: #e2e8f0;
+}
+
+
+/* =========================
+   Result Card
+========================= */
+
+.result-card {
+    margin-top: 30px;
+    padding: 24px;
+
+    background: #f8fbff;
+
+    border: 1px solid #e5eefb;
+    border-radius: 18px;
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.result-header h2 {
+    font-size: 17px;
+    color: #172033;
+}
+
+
+/* =========================
+   Badge
+========================= */
+
+.badge {
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    background: #e5e7eb;
+    color: #6b7280;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   BMI Number
+========================= */
+
+.bmi-number {
+    text-align: center;
+    margin: 10px 0 22px;
+}
+
+.bmi-number span {
+    font-size: 52px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.bmi-number small {
+    display: block;
+
+    margin-top: -5px;
+
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* =========================
+   Category
+========================= */
+
+.category {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 14px 16px;
+
+    background: white;
+
+    border-radius: 12px;
+}
+
+.category span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.category strong {
+    color: #2563eb;
+    font-size: 15px;
+}
+
+
+/* =========================
+   BMI Scale
+========================= */
+
+.bmi-scale {
+    margin-top: 24px;
+}
+
+.scale-bar {
+    display: flex;
+
+    height: 9px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+}
+
+.scale-segment {
+    flex: 1;
+}
+
+.underweight {
+    background: #60a5fa;
+}
+
+.normal {
+    background: #34d399;
+}
+
+.overweight {
+    background: #fbbf24;
+}
+
+.obese {
+    background: #f87171;
+}
+
+.scale-labels {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 8px;
+
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+
+/* =========================
+   Suggestion
+========================= */
+
+.suggestion-card {
+    display: flex;
+    gap: 14px;
+
+    margin-top: 20px;
+    padding: 18px;
+
+    background: #f0fdf9;
+
+    border: 1px solid #d1fae5;
+    border-radius: 16px;
+}
+
+.suggestion-icon {
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: white;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+}
+
+.suggestion-card h2 {
+    margin-bottom: 5px;
+
+    font-size: 15px;
+    color: #065f46;
+}
+
+.suggestion-card p {
+    color: #4b5563;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   Disclaimer
+========================= */
+
+.disclaimer {
+    margin-top: 22px;
+
+    text-align: center;
+
+    color: #9ca3af;
+
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 600px) {
+
+    .page {
+        padding: 20px 14px;
+    }
+
+    .bmi-card {
+        padding: 26px 20px;
+        border-radius: 20px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .bmi-number span {
+        font-size: 44px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .reset-btn {
+        width: 100%;
+    }
+
+    .scale-labels {
+        font-size: 9px;
+    }
+}
